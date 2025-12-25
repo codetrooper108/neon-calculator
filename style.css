@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #050505;
+}
+
+.container {
+    position: relative;
+}
+
+.calculator {
+    position: relative;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #0ff,
+                0 0 40px #0ff;
+}
+
+.display {
+    margin-bottom: 20px;
+}
+
+.display input {
+    width: 100%;
+    height: 60px;
+    background: #000;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 32px;
+    text-align: right;
+    color: #0ff;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.btn {
+    padding: 15px;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background: #111;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 5px #000;
+    transition: 0.2s;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn:hover {
+    background: #222;
+}
+
+/* Neon effects for numbers */
+.btn:not(.operator):not(.equal) {
+    color: #fff;
+    text-shadow: 0 0 5px #fff;
+}
+
+.btn:not(.operator):not(.equal):hover {
+    box-shadow: 0 0 10px #fff;
+}
+
+/* Operator buttons */
+.operator {
+    color: #f0f;
+    text-shadow: 0 0 5px #f0f;
+}
+
+.operator:hover {
+    background: #222;
+    box-shadow: 0 0 10px #f0f;
+}
+
+/* Equal button */
+.equal {
+    background: #0ff;
+    color: #000;
+    font-weight: bold;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.equal:hover {
+    background: #0ff;
+    box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+}
